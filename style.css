@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(circle, rgb(47, 19, 112), #000);
+}
+
+h1 {
+  color: #fff;
+  -webkit-text-stroke-width: 4px;
+  -webkit-text-stroke-color: #8958ff;
+  font-family: "Jolly Lodger";
+  font-size: 96px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+#jogo {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 23px;
+  max-width: 80%;
+  margin: 0 auto;
+  padding: 82px;
+}
+
+#jogo div {
+  width: 176px;
+  height: 176px;
+  border-radius: 12px;
+  background: #ffe3bd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#jogo .buu {
+  color: #fff;
+  width: 176px;
+  height: 176px;
+  border-radius: 12px;
+  background: rgba(137, 88, 255, 1);
+  text-align: center;
+  font-family: "Jolly Lodger";
+  font-size: 72px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
